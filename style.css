@@ -1,0 +1,276 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #111827;
+  background-color: #f6f7fb;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 700;
+  color: #111827;
+}
+
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+.container {
+  max-width: 1050px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* En-tête */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.brand-title {
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.brand-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Mise en page principale : 2 colonnes sur desktop */
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.sidebar-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Cartes principales */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.form-card .section-title,
+.comments-card .section-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.recipe-intro {
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* Zone recette */
+.recipe-box {
+  background-color: #fafafa;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.sub-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.sub-title + ul,
+.sub-title + ol {
+  margin-bottom: 16px;
+}
+
+.recipe-box > :last-child {
+  margin-bottom: 0;
+}
+
+.ingredients-list,
+.steps-list {
+  padding-left: 20px;
+}
+
+.ingredients-list li,
+.steps-list li {
+  margin-bottom: 4px;
+}
+
+/* Formulaire */
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-weight: 600;
+  color: #111827;
+}
+
+.field-input,
+.field-textarea {
+  width: 100%;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.field-textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.field-input:focus,
+.field-textarea:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
+
+.field-hint {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.btn-publish {
+  width: 100%;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.btn-publish:hover {
+  opacity: 0.92;
+}
+
+/* Message d'erreur */
+.error-message {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background-color: #fee2e2;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* Liste des commentaires */
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comment-item {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.comment-author {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.comment-body {
+  font-size: 14px;
+  color: #111827;
+  word-break: break-word;
+}
+
+.btn-delete {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #dc2626;
+  background-color: transparent;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background-color: #fee2e2;
+}
+
+/* Pied de page */
+.site-footer {
+  padding-top: 12px;
+  padding-bottom: 24px;
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Responsive : 1 colonne à partir de 900px et en dessous */
+@media (max-width: 900px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+}
